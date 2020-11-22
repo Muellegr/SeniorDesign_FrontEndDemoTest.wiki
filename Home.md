@@ -1,3 +1,9 @@
+Kicad has really open files and interfaces.  Over the years people have written python functions to interact with these files.  
+
+Another feature of Kicad is that you can add custom fields to every part - in this case I added parameters for a URL and descriptive name.  The benefit is every part tracks it's real life part from within Kicad. 
+
+It also means I can use existing python functions to do stuff like generate a bill of materials from that data.  The /Support    folder has the scripts in it.
+
 | Part Purpose |  #  | Value | References | Notes | 
 |:---|:---|:---|:---|:---|
 | [ Bypass Cap ]( https://www.digikey.com/en/products/detail/taiyo-yuden/EMK316BJ106KL-T/930691 ) | 8 | 10uF | C101, C104, C201, C203, C205, C206, C207, C208 |  |
